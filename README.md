@@ -1,6 +1,6 @@
 # RustTrip : règles de confidentialité
 
-*Dernière mise à jour : 24 décembre 2026*
+*Dernière mise à jour : 28 décembre 2026*
 
 *[English version below](#rusttrip-privacy-policy)*
 
@@ -23,6 +23,8 @@ Le développeur de RustTrip n'a pas de serveur et ne reçoit aucune donnée de l
 
 - **Téléchargement des cartes** : l'appli se connecte à GitHub. Comme pour tout site, GitHub voit
   ton adresse IP et les fichiers demandés. Ta position n'est pas transmise.
+- **Mises à jour de l'appli** : la version installée depuis Google Play demande au Play Store s'il
+  existe une version plus récente, selon les règles de Google.
 - **Contributions à OpenStreetMap (facultatif)** : si tu connectes ton compte OpenStreetMap et que
   tu ajoutes une correction, une note ou une trace, l'appli l'envoie à OpenStreetMap avec le lieu
   concerné (pour une trace, tout le parcours). Une correction ou une note est **publique** et
@@ -68,7 +70,7 @@ sur la fiche de l'appli dans Google Play.
 
 # RustTrip: privacy policy
 
-*Last updated: 24 December 2026*
+*Last updated: 28 December 2026*
 
 RustTrip (`dev.rusttrip`) is an offline navigation app for Android based on OpenStreetMap. It needs
 no account and has no ads and no usage analytics. The developer of RustTrip runs no server and
@@ -88,6 +90,8 @@ receives no data from the app.
 
 - **Map downloads** come from GitHub, which sees your IP address and the files requested. Your
   location is not sent.
+- **App updates**: the version installed from Google Play asks the Play Store whether a newer version
+  exists, under Google's own terms.
 - **OpenStreetMap contributions (optional)**: if you connect your OpenStreetMap account and add a
   fix, a note or a track, the app sends it to OpenStreetMap with the place concerned (for a track,
   the whole path). Fixes and notes are **public** and linked to your OpenStreetMap account; for a
