@@ -15,9 +15,9 @@ envoyer toi-même (le journal d'erreurs, par exemple).
   Pendant un guidage, l'enregistrement d'une trace, ou tant que RustTrip est sur l'écran d'une voiture,
   l'appli l'utilise aussi écran éteint ou en arrière-plan, avec une notification visible. La dernière position
   connue est gardée pour rouvrir la carte au même endroit. RustTrip ne l'envoie pas au développeur.
-- **Boussole et capteurs de mouvement** : lus pour montrer la direction où tu regardes, et pour que ton point
-  ne bouge pas quand le téléphone est immobile. Rien n'en est gardé, à part la qualité de la boussole dans le
-  journal d'activité.
+- **Boussole et capteurs de mouvement** : lus pour montrer la direction où tu regardes, pour que ton point
+  ne bouge pas quand le téléphone est immobile, pour suivre les virages en route (gyroscope), et pour savoir si la
+  voiture est arrêtée dans un tunnel. Rien n'en est gardé, à part la qualité de ces capteurs dans le journal d'activité.
 - **Favoris, listes de lieux, recherches récentes, derniers types de lieux ajoutés, historique des trajets et
   traces** : enregistrés dans l'appli. Ils n'en sortent que si tu les partages ou les exportes.
 - **Bilans de conduite** : pour chaque guidage en voiture, l'appli garde le parcours, avec les heures et les
@@ -69,7 +69,7 @@ RustTrip ne vend aucune donnée et n'en transmet à aucun annonceur.
 
 - **Position** : t'afficher sur la carte et te guider. Sans elle, la carte et la recherche fonctionnent.
 - **Notifications** : guidage, trace et téléchargement en cours, rappel de stationnement.
-- **Alarmes** : rappel de stationnement à l'heure dite.
+- **Alarmes et démarrage du téléphone** : rappel de stationnement à l'heure dite, remis si le téléphone redémarre.
 - **Vibrations** : prévenir avant un virage.
 - **Internet** : télécharger les cartes et envoyer tes contributions, comme expliqué plus haut.
 - **Installer des applis** : seulement dans la version téléchargée depuis GitHub, pour ses propres mises à jour.
@@ -116,8 +116,9 @@ receives nothing from the app, except what you choose to send yourself (the erro
   track recording, or while RustTrip is on a car screen, it is also used with the screen off or in the
   background, with a visible notification. The last known position is kept so that the map reopens in the same
   place. RustTrip does not send it to the developer.
-- **Compass and motion sensors** are read to show which way you are facing, and to keep your dot in place when
-  the phone is not moving. Nothing is kept from them, except the compass quality in the activity log.
+- **Compass and motion sensors** are read to show which way you are facing, to keep your dot in place when the phone
+  is not moving, to follow turns on the road (gyroscope), and to know whether the car has stopped in a tunnel. Nothing is
+  kept from them, except how reliable they are, in the activity log.
 - **Favourites, place lists, recent searches, the last kinds of places you added, trip history and tracks** are
   stored in the app and leave it only if you share or export them.
 - **Driving reports**: for each trip guided by car, the app keeps the path with its times and speeds. It is
@@ -167,7 +168,7 @@ RustTrip sells no data and passes none to advertisers.
 
 - **Location**: to show you on the map and guide you. Without it, the map and the search still work.
 - **Notifications**: navigation, track and download in progress, parking reminder.
-- **Alarms**: parking reminder at the right time.
+- **Alarms and phone start-up**: parking reminder at the right time, set again if the phone restarts.
 - **Vibration**: a warning before a turn.
 - **Internet**: to download maps and send your contributions, as explained above.
 - **Installing apps**: only in the version downloaded from GitHub, for its own updates.
